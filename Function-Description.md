@@ -1,10 +1,9 @@
 # Execution method using terminal
 
-> [!TIP]
-> This is a TIP
+[!TIP]
+The following should be done first.
 
-|Execution command (in terminal)| |
-   ---|---
- python video_facial_landmarks.py \
-	--shape-predictor shape_predictor_68_face_landmarks.dat | start shape predict(keras)
-python video_facial_landmarks.py --shape-predictor shape_predictor_68_face_landmarks.dat --picamera 1 | start picamera command
+
+python video_facial_landmarks.py \
+	--shape-predictor shape_predictor_68_face_landmarks.dat 
+python video_facial_landmarks.py --shape-predictor shape_predictor_68_face_landmarks.dat --picamera 1 
