@@ -30,6 +30,7 @@ The development environment and programming language used to produce the propose
 ***
 
 - Tool
+
 |Name|Version|
    ---|---
   Python | v3.7.3 
@@ -41,7 +42,7 @@ The development environment and programming language used to produce the propose
    |Library|Version|
    ---|---
   dlib | v19.17.0
-   argparse | v3.2
-imutil | v0.3.2
-os | v1.2.1
-face_util |v3.4 
+  argparse | v3.2
+  imutil | v0.3.2
+  os | v1.2.1
+  face_util |v3.4 
