@@ -1,4 +1,5 @@
 # Introduction 
+## Why we developed this project?
 <img width="300" height="300" alt="스크린샷 2019-06-04 오후 4 39 41" src="https://user-images.githubusercontent.com/33092371/58861405-45ea5d80-86e9-11e9-80a7-50346a94b743.png">
 <img width="300" height="300" alt="스크린샷 2019-06-04 오후 4 58 53" src="https://user-images.githubusercontent.com/33092371/58861665-df197400-86e9-11e9-8bd7-a38daa0b3457.png">
 
