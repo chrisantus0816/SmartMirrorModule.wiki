@@ -39,7 +39,7 @@ The development environment and programming language used to produce the propose
 
 - Used Library
 
-   |Library|Version|
+ |Library|Version|
    ---|---
   dlib | v19.17.0
   argparse | v3.2
