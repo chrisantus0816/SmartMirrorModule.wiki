@@ -4,7 +4,7 @@
 <img width="300" alt="스크린샷 2019-06-04 오후 5 22 08" src="https://user-images.githubusercontent.com/33092371/58863103-16d5eb00-86ed-11e9-8ac8-1e88b0f466ae.png">
 
 
-                  Figure1                   Figure2
+                  Figure1                         Figure2
 
 
 ***
