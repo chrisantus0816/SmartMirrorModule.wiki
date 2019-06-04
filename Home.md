@@ -1,9 +1,7 @@
 # Introduction 
-<img width="300" alt="스크린샷 2019-06-04 오후 4 39 41" src="https://user-images.githubusercontent.com/33092371/58861405-45ea5d80-86e9-11e9-80a7-50346a94b743.png">
-<img width="300" alt="스크린샷 2019-06-04 오후 4 58 53" src="https://user-images.githubusercontent.com/33092371/58861665-df197400-86e9-11e9-8bd7-a38daa0b3457.png">
-## The Role and Availability of Mirror 
-### Every morning, we look at ourselves in the mirror as soon as we wake up.
-### While looking in the mirror, we put make-up and hair on and adjust our dress.
+<img width="300" height="300" alt="스크린샷 2019-06-04 오후 4 39 41" src="https://user-images.githubusercontent.com/33092371/58861405-45ea5d80-86e9-11e9-80a7-50346a94b743.png">
+<img width="300" height="300" alt="스크린샷 2019-06-04 오후 4 58 53" src="https://user-images.githubusercontent.com/33092371/58861665-df197400-86e9-11e9-8bd7-a38daa0b3457.png">
+
 
 Recently, IOT-based equipment has been increasing rapidly and it is widely used in real life. In addition, large companies are enjoying steep growth with interest. For example, Samsung's "mirror display" shows that it provides tailor-made hair consulting and weather information services to its customers in the beauty salon where the product is installed. However, these smart mirror products have disadvantages in that they are not only experiential because they are limited to interaction with the user.
 * * *
